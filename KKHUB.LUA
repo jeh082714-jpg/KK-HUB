@@ -39,6 +39,7 @@ local VALID_KEYS = {
     "KK_HUB_2026C8D3W6N4Y",
     "KK_HUB_2026J5K9M2Q7T",
     "KK_HUB_2026Q7M2K9X4P"
+    "발로란트가 하고싶어요"
 }
 
 -- 인증 성공 여부 대기 변수 및 자동 저장 파일 이름
